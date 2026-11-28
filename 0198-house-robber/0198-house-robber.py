@@ -1,8 +1,6 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
-        for i in range(1,len(nums)):
-            if i==1:
-                nums[i]=max(nums[i],nums[i-1])
-            else:
-                nums[i]=max(nums[i]+nums[i-2],nums[i-1])
-        return nums[-1]
+        p1,p2=0,0
+        for i in nums:
+            p2,p1=p1,max(p2+i,p1)
+        return p1
