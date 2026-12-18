@@ -4,4 +4,4 @@ from visits v
 left join Transactions t
 on v.visit_id=t.visit_id
 where t.amount is NULL
-group by v.customer_id
+group by v.customer_id;
