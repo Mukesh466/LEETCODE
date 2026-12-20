@@ -10,3 +10,4 @@ class Solution:
             common.add(s[right])
             maxi=max(maxi,len(common))
         return maxi
+        
